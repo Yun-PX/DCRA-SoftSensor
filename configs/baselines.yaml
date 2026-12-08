@@ -1,0 +1,36 @@
+Frozen_GRU: {}
+EWMA_Bias:
+  beta: [0.05, 0.1, 0.2, 0.3, 0.5]
+Delayed_OFT:
+  lr: [0.0001, 0.0005, 0.001, 0.005]
+Delayed_RLS:
+  forgetting: [0.98, 0.99, 0.995, 0.998, 0.9995]
+  ridge: [0.1, 1, 5, 20, 100]
+Delayed_JITL:
+  k: [32, 64, 128]
+  ridge: [1, 10]
+  mode: [residual, target]
+TAFAS:
+  lr: [0.0005, 0.002, 0.005]
+Proceed:
+  weight_decay: [0.0001, 0.001]
+  lr: [0.0001, 0.001]
+SOLID_Tuned:
+  neighbors: 32
+  head_steps: 10
+  lr: [0.005, 0.02, 0.05]
+ADAPT_Z_Online:
+  oof_weight_decay: [0.0001, 0.001]
+  oof_lr: [0.0001, 0.001]
+  online_lr: [0.0001, 0.0005, 0.002]
+DCRA w/o Hazard:
+  eta: [4, 8]
+  kappa_lev: 0
+  kappa_traj: 0
+DCRA-Fixed:
+  eta: 6
+  kappa_lev: 0.35
+  kappa_traj: 0.45
+  gamma: 0.97
+  delta: 0.75
+

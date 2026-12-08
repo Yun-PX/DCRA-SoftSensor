@@ -1,0 +1,9 @@
+/data/
+/checkpoints/
+/results/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.zip
+*.log
+

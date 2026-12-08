@@ -1,0 +1,42 @@
+gas_nox:
+  dataset: gas
+  target: NOX
+  split_rows: [15039, 3576, 18118]
+  split_rule: 2011-2012 train, first half of 2013 validation, remaining rows test
+  sensor_seconds: 3600
+  evaluation_seconds: 3600
+  delays: [1, 6, 12, 24, 48]
+gas_co:
+  dataset: gas
+  target: CO
+  split_rows: [15039, 3576, 18118]
+  split_rule: 2011-2012 train, first half of 2013 validation, remaining rows test
+  sensor_seconds: 3600
+  evaluation_seconds: 3600
+  delays: [1, 6, 12, 24, 48]
+mining:
+  dataset: mining
+  target: "%_Silica_Concentrate"
+  exclude: "%_Iron_Concentrate"
+  split_rows: [1638, 615, 1844]
+  split_rule: chronological 40/15/45
+  sensor_seconds: 20
+  evaluation_seconds: 3600
+  delays: [1, 3, 6, 12]
+tep_e:
+  dataset: tep
+  target: XMEAS(38)
+  split_rows: [14016, 5256, 15768]
+  split_rule: chronological 40/15/45 on the GC refresh clock
+  sensor_seconds: 180
+  evaluation_seconds: 900
+  delays: [1, 4, 8, 16, 32]
+tep_selected:
+  dataset: tep
+  target: XMEAS(34)
+  split_rows: [35040, 13140, 39420]
+  split_rule: chronological 40/15/45 on the GC refresh clock
+  sensor_seconds: 180
+  evaluation_seconds: 360
+  delays: [1, 4, 8, 16, 32]
+

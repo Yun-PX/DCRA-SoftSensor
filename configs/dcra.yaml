@@ -1,0 +1,19 @@
+experts: ["Null", LocBias, RLS-Fast, RLS-Med, RLS-Slow]
+local_beta: 0.35
+rls_forgetting_and_ridge: [[0.975, 2], [0.993, 5], [0.9985, 25]]
+rls_intercept_ratio: 0.05
+trajectory_sensitivity: [0, 1, 0.8, 0.4, 0.1]
+staleness: [0.8, 0.6, 0.2, 0]
+risk_discount: 0.97
+hazard_threshold: 0.75
+moment_decay: 0.995
+hazard_box: [0, 0.6]
+calibration:
+  eta: [4, 8]
+  kappa_lev: [0, 0.25, 0.6]
+  kappa_traj: [0, 0.25, 0.6]
+fixed:
+  eta: 6
+  kappa_lev: 0.35
+  kappa_traj: 0.45
+
